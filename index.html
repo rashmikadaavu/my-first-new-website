@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prism Bloom, a short animated title sequence presented by Rashmika.">
+  <meta name="theme-color" content="#160f20">
+  <title>Prism Bloom — Rashmika</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="wordmark" href="#top" aria-label="Rashmika, home">
+        <span class="spark" aria-hidden="true"></span>
+        rashmika
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#film">The film</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Rashmika presents</p>
+        <h1 id="hero-title">Prism <em>Bloom</em></h1>
+        <p class="hero-description">A title sequence in rose, violet, and gold.</p>
+        <div class="hero-actions">
+          <a class="play-link" href="#film" data-watch-film>
+            <span class="play-icon" aria-hidden="true"></span>
+            Watch the film
+          </a>
+          <span class="runtime">0:05 <span aria-hidden="true">·</span> Silent</span>
+        </div>
+      </div>
+
+      <figure class="hero-art">
+        <div class="art-frame">
+          <img src="assets/prism-bloom-art.jpg" alt="A sculptural bloom of folded rose, lavender, and gold petals" width="1120" height="1400" fetchpriority="high">
+          <span class="art-spark spark" aria-hidden="true"></span>
+        </div>
+        <figcaption><span>Prism Bloom</span><span>Key art</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="film-section" id="film" aria-labelledby="film-title">
+      <div class="shell film-layout">
+        <div class="film-copy">
+          <h2 id="film-title">The film</h2>
+          <p>Color fans in from opposite corners as the name appears, framed by fine rings and points of light.</p>
+        </div>
+        <div class="film-media">
+          <video id="prism-film" aria-label="Rashmika presents, the Prism Bloom title sequence" controls playsinline preload="metadata" poster="assets/prism-bloom-poster.jpg" width="1080" height="1080">
+            <source src="assets/prism-bloom.mp4" type="video/mp4">
+            <a href="assets/prism-bloom.mp4">Open the Prism Bloom film</a>
+          </video>
+          <p class="playback-message" id="playback-message" role="status" hidden>Try the play button on the video, or <a href="assets/prism-bloom.mp4">open the film directly</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="about shell" id="about" aria-labelledby="about-title">
+      <span class="about-spark spark" aria-hidden="true"></span>
+      <div>
+        <h2 id="about-title">About Prism Bloom</h2>
+        <p>The landing page takes its palette and petal shapes from the original animation. The key art translates those ribbons into a single bloom of folded paper.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <a class="wordmark" href="#top" aria-label="Rashmika, home">rashmika</a>
+      <a class="back-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>
